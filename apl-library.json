@@ -1,0 +1,20 @@
+{
+  "name": "humbug",
+  "package": "humbug",
+  "version": "1.0.0",
+  "title": "مكتبة humbug — مكتبة humbug للغة APL للغة APL",
+  "description": "مكتبة humbug للغة APL. كلمات عربية للغة APL تلف حزمة humbug.",
+  "entry": "humbug_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "humbug"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "humbug"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-humbug"
+}
