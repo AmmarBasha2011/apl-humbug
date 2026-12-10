@@ -3,7 +3,7 @@
  "package": "humbug",
  "version": "1.0.0",
  "title": "مكتبة humbug للغة APL",
- "description": "مكتبة humbug للغة APL. كلمات عربية للغة APL تلف حزمة humbug.",
+ "description": "معرفة مستخدمي أدوات المطوّرين بأسماء عربية: توليد معاملات الترشيح والقوائم.",
  "entry": "humbug_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
